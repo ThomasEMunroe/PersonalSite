@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>temunroe.com</title>
+  <meta name="description" content="Personal site and projects.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8f6;
+      --text: #1d2521;
+      --muted: #56625b;
+      --accent: #1f6b4a;
+      --line: #d5dbd6;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141a17;
+        --text: #e7ece8;
+        --muted: #a0ada5;
+        --accent: #7fcba5;
+        --line: #2f3a34;
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 1.125rem/1.6 system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+      padding: 15vh 1.5rem 4rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(2.25rem, 9vw, 3.5rem);
+      line-height: 1.1;
+      color: var(--accent);
+    }
+
+    h2 {
+      margin: 3rem 0 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+      font-size: 1.25rem;
+    }
+
+    p {
+      margin: 0.5rem 0;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Change this to your name or whatever you want the site called -->
+    <h1>temunroe.com</h1>
+    <p>A home for my personal projects.</p>
+
+    <h2>Projects</h2>
+    <p>The first one is on its way.</p>
+
+    <!-- When you have a project to show, replace the line above with:
+    <p><a href="https://example.com">Project name</a>: what it does.</p>
+    -->
+  </main>
+</body>
+</html>
